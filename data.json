@@ -1,0 +1,2157 @@
+{
+  "nodes": [
+    {
+      "id": "prj_music_for_airport_arrival",
+      "label": "Music for Airport: Arrival",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_tresor_x_moct",
+      "label": "Tresor x MOCT",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_tanits_toon",
+      "label": "Tanits Toon",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_liliana_cavani_retrospective",
+      "label": "Liliana Cavani's Retrospective",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_making_useless_things",
+      "label": "Making Useless Things",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "ser_modern_contemporary_art_armenia_global_context",
+      "label": "Modern and Contemporary Art: Armenia in a Global Context",
+      "group": "project",
+      "color": "#DFC242"
+    },
+    {
+      "id": "prj_educational_mission_of_museums",
+      "label": "The Educational Mission of Museums: The Example of the Cafesjian Center for the Arts",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_curatorial_orbit_of_contemporary_art",
+      "label": "The Curatorial Orbit of Contemporary Art",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_women_artists_in_armenian_art",
+      "label": "Women Artists in Armenian Art",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_margins_of_armenian_modern_contemporary_art_part_2",
+      "label": "The Margins of Armenian Modern and Contemporary Art. Part 2",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_margins_of_armenian_modern_contemporary_art_part_1",
+      "label": "The Margins of Armenian Modern and Contemporary Art. Part 1",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_art_dreams_for_the_new_european_bauhaus",
+      "label": "Art Dreams For The New European Bauhaus",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_jam_discipline_2",
+      "label": "Jam Discipline #2",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_1915_the_armenian_files_and_conspiratio",
+      "label": "1915 The Armenian Files & Conspiratio",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_asa_forum",
+      "label": "ASA Forum",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_soundcrit",
+      "label": "SoundCrit",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_bring_your_own_beamer",
+      "label": "Bring Your Own Beamer",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_80th_anniversary_state_academy_of_fine_arts",
+      "label": "80th anniversary of The State Academy of Fine Arts",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "ser_highfest",
+      "label": "HighFest",
+      "group": "project",
+      "color": "#DFC242"
+    },
+    {
+      "id": "prj_antanelee_performance",
+      "label": "Antanelee Performance",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_round_table",
+      "label": "Round Table",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_educational_program_for_nopa_festival",
+      "label": "Educational Program for NOPA Festival",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_theatrical_music_modern_ballet",
+      "label": "Theatrical Music — Modern Ballet",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_yerevan_music_week_dark_jazz_concert",
+      "label": "Yerevan Music Week: Dark Jazz Concert",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_the_other_sounds",
+      "label": "The Other Sounds: Transforming Folk Recordings into Digital Instruments",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_audible_spaces",
+      "label": "Audible Spaces",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_notations_laboratory_showcase",
+      "label": "Notations Laboratory & Showcase",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_artificial_intelligence_in_music_composition",
+      "label": "Artificial Intelligence in Music Composition",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_on_sound_as_material",
+      "label": "On Sound as Material",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "ser_chronofest",
+      "label": "Chronofest",
+      "group": "project",
+      "color": "#DFC242"
+    },
+    {
+      "id": "prj_how_international_festivals_are_transforming_theatre",
+      "label": "How International Festivals Are Transforming Theatre",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_whats_the_point_of_it_all",
+      "label": "What's the Point of It All?",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_kap_performance",
+      "label": "KAP Performance",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_art_and_science_exhibitions_at_schools",
+      "label": "Art & Science Exhibitions at Schools",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_design_stories",
+      "label": "Design Stories",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "ser_synthesis_and_electronic_music",
+      "label": "Synthesis and Electronic Music",
+      "group": "project",
+      "color": "#DFC242"
+    },
+    {
+      "id": "prj_basic_sound_synthesis_2",
+      "label": "Basic Sound Synthesis #2",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_role_of_project_thinking_in_the_creative_process",
+      "label": "The Role of Project Thinking in the Creative Process",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_basic_sound_synthesis",
+      "label": "Basic Sound Synthesis",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_etudes_lab_1",
+      "label": "Etudes Lab #1",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_jam_discipline_1",
+      "label": "Jam Discipline #1",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_cosmic_perspective",
+      "label": "Cosmic Perspective",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_intersection_of_creativity_and_technology",
+      "label": "Intersection of Creativity and Technology",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "ser_esthetic_joys_embassy_jimi_tenor",
+      "label": "Esthetic Joys Embassy / ПЭУ x Jimi Tenor",
+      "group": "project",
+      "color": "#DFC242"
+    },
+    {
+      "id": "prj_creating_live_performance_setup_and_concept",
+      "label": "Creating live performance setup & concept",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_music_lab_with_jimi_tenor",
+      "label": "Music lab with Jimi Tenor",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_big_music_jam",
+      "label": "Big music jam",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "prj_industry_participants_meetup",
+      "label": "Industry Participants Meetup",
+      "group": "project",
+      "color": "#4C4646"
+    },
+    {
+      "id": "ent_artist_jimi_tenor",
+      "label": "Jimi Tenor",
+      "group": "entity",
+      "color": "#DFC242"
+    },
+    {
+      "id": "ent_artist_mard_mutantar",
+      "label": "Mard Mutantar",
+      "group": "entity",
+      "color": "#DFC242"
+    },
+    {
+      "id": "ent_format_concert",
+      "label": "Concert",
+      "group": "entity",
+      "color": "#FF7556"
+    },
+    {
+      "id": "ent_format_jam_session",
+      "label": "Jam Session",
+      "group": "entity",
+      "color": "#FF7556"
+    },
+    {
+      "id": "ent_format_lab",
+      "label": "Lab",
+      "group": "entity",
+      "color": "#FF7556"
+    },
+    {
+      "id": "ent_format_lecture",
+      "label": "Lecture",
+      "group": "entity",
+      "color": "#FF7556"
+    },
+    {
+      "id": "ent_format_panel_discussion",
+      "label": "Panel Discussion",
+      "group": "entity",
+      "color": "#FF7556"
+    },
+    {
+      "id": "ent_format_performance",
+      "label": "Performance",
+      "group": "entity",
+      "color": "#FF7556"
+    },
+    {
+      "id": "ent_format_public_talk",
+      "label": "Public Talk",
+      "group": "entity",
+      "color": "#FF7556"
+    },
+    {
+      "id": "ent_format_series_of_lectures",
+      "label": "Series of Lectures",
+      "group": "entity",
+      "color": "#FF7556"
+    },
+    {
+      "id": "ent_format_workshop",
+      "label": "Workshop",
+      "group": "entity",
+      "color": "#FF7556"
+    },
+    {
+      "id": "ent_organization_asa",
+      "label": "ASA",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_cafesjian_center_for_the_arts",
+      "label": "Cafesjian Center for the Arts",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_charentsavan_school_4",
+      "label": "Charentsavan School #4",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_chronofest",
+      "label": "Chronofest",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_common_ground",
+      "label": "Common Ground",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_cyber_folk",
+      "label": "Cyber Folk",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_esthetic_joys_embassy_пэу",
+      "label": "Esthetic Joys Embassy / ПЭУ",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_hayfilm_cluster",
+      "label": "Hayfilm Cluster",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_highfest",
+      "label": "HighFest",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_keron_foundation",
+      "label": "Keron Foundation",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_kin_womens_international_film_festival",
+      "label": "KIN Women’s International Film Festival",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_komitas_yerevan_state_conservatory",
+      "label": "Komitas Yerevan State Conservatory",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_library_for_architecture",
+      "label": "Library for Architecture",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_moct",
+      "label": "MOCT",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_national_library_of_armenia",
+      "label": "National Library of Armenia",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_nikolay_nikoghosyan_cultural_foundation",
+      "label": "Nikolay Nikoghosyan Cultural Foundation",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_nopa",
+      "label": "NOPA",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_rambalkoshe",
+      "label": "Rambalkoshe",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_sec",
+      "label": "SEC",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_state_academy_of_fine_arts",
+      "label": "State Academy of Fine Arts",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_the_state_philharmonia_of_armenia",
+      "label": "The State Philharmonia of Armenia",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_tresor_berlin",
+      "label": "Tresor Berlin",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_urvakan_festival",
+      "label": "Urvakan Festival",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_varpet",
+      "label": "Varpet",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_woods",
+      "label": "WOODS",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_organization_yerevan_state_school_57",
+      "label": "Yerevan State School #57",
+      "group": "entity",
+      "color": "#6A50FF"
+    },
+    {
+      "id": "ent_person_andriesh_gandrabur",
+      "label": "Andriesh Gandrabur",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_aram_hovhannisyan",
+      "label": "Aram Hovhannisyan",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_armen_yesayants",
+      "label": "Armen Yesayants",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_artur_ghukasyan",
+      "label": "Artur Ghukasyan",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_artyom_manukyan",
+      "label": "Artyom Manukyan",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_carla_diana",
+      "label": "Carla Diana",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_davit_sukiasyan",
+      "label": "Davit Sukiasyan",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_jan_wierkowski",
+      "label": "Jan Świerkowski",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_lisa_shirinyan",
+      "label": "Lisa Shirinyan",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_lois_macdonald",
+      "label": "Lois Macdonald",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_maria_cristina_didero",
+      "label": "Maria Cristina Didero",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_marina_davydova",
+      "label": "Marina Davydova",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_misak_samokatian",
+      "label": "Misak Samokatian",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_nicolas_jaar",
+      "label": "Nicolas Jaar",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_patrizia_fregonese_de_filippo",
+      "label": "Patrizia Fregonese de Filippo",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_robert_lippok",
+      "label": "Robert Lippok",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_roberto_paci_dal",
+      "label": "Roberto Paci Dalò",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_sebastian_frisch",
+      "label": "Sebastian Frisch",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_sergey_umroyan",
+      "label": "Sergey Umroyan",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_shahen_khandkaryan_aka_shhau",
+      "label": "Shahen Khandkaryan (aka Shhau)",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_person_vardan_harutyunyan",
+      "label": "Vardan Harutyunyan",
+      "group": "entity",
+      "color": "#E8DED3"
+    },
+    {
+      "id": "ent_place_agbu_armenia_hall",
+      "label": "AGBU Armenia Hall",
+      "group": "entity",
+      "color": "#322C2E"
+    },
+    {
+      "id": "ent_place_art_space_of_nikolay_nikoghosyan_cultural_foundation",
+      "label": "Art Space of Nikolay Nikoghosyan Cultural Foundation",
+      "group": "entity",
+      "color": "#322C2E"
+    },
+    {
+      "id": "ent_place_common_ground_yerevan",
+      "label": "Common Ground Yerevan",
+      "group": "entity",
+      "color": "#322C2E"
+    },
+    {
+      "id": "ent_place_gabriel_sundukyan_national_academic_theatre",
+      "label": "Gabriel Sundukyan National Academic Theatre",
+      "group": "entity",
+      "color": "#322C2E"
+    },
+    {
+      "id": "ent_place_martiros_sarian_house_museum",
+      "label": "Martiros Sarian House-Museum",
+      "group": "entity",
+      "color": "#322C2E"
+    },
+    {
+      "id": "ent_place_northern_bus_station_yerevan_childrens_railway_yerevan_botanical_garden_library_for_architecture",
+      "label": "Northern Bus Station / Yerevan Children's Railway / Yerevan Botanical Garden / Library for Architecture",
+      "group": "entity",
+      "color": "#322C2E"
+    },
+    {
+      "id": "ent_place_npak",
+      "label": "NPAK",
+      "group": "entity",
+      "color": "#322C2E"
+    },
+    {
+      "id": "ent_place_state_philharmonia_of_armenia",
+      "label": "State Philharmonia of Armenia",
+      "group": "entity",
+      "color": "#322C2E"
+    },
+    {
+      "id": "ent_place_state_philharmonia_of_armenia_ground_floor",
+      "label": "State Philharmonia of Armenia Ground Floor",
+      "group": "entity",
+      "color": "#322C2E"
+    },
+    {
+      "id": "ent_place_state_philharmonia_of_armenia_yerevan",
+      "label": "State Philharmonia of Armenia, Yerevan",
+      "group": "entity",
+      "color": "#322C2E"
+    },
+    {
+      "id": "ent_place_woods_center",
+      "label": "Woods Center",
+      "group": "entity",
+      "color": "#322C2E"
+    },
+    {
+      "id": "ent_place_woods_yerevan_armenia",
+      "label": "Woods Yerevan Armenia",
+      "group": "entity",
+      "color": "#322C2E"
+    },
+    {
+      "id": "ent_place_yerevan_no_57_school_charentsavan_school_4",
+      "label": "Yerevan No. 57 School / Charentsavan School #4",
+      "group": "entity",
+      "color": "#322C2E"
+    },
+    {
+      "id": "ent_place_zvartnots_international_airport",
+      "label": "Zvartnots International Airport",
+      "group": "entity",
+      "color": "#322C2E"
+    },
+    {
+      "id": "ent_stream_community_event",
+      "label": "Community Event",
+      "group": "entity",
+      "color": "#B882EF"
+    },
+    {
+      "id": "ent_stream_infrastructure",
+      "label": "Infrastructure",
+      "group": "entity",
+      "color": "#B882EF"
+    },
+    {
+      "id": "ent_stream_kids_and_teens",
+      "label": "Kids & Teens",
+      "group": "entity",
+      "color": "#B882EF"
+    },
+    {
+      "id": "ent_stream_lab",
+      "label": "Lab",
+      "group": "entity",
+      "color": "#B882EF"
+    },
+    {
+      "id": "ent_stream_public_event",
+      "label": "Public Event",
+      "group": "entity",
+      "color": "#B882EF"
+    },
+    {
+      "id": "ent_stream_special_project",
+      "label": "Special Project",
+      "group": "entity",
+      "color": "#B882EF"
+    }
+  ],
+  "links": [
+    {
+      "source": "prj_1915_the_armenian_files_and_conspiratio",
+      "target": "ent_person_roberto_paci_dal"
+    },
+    {
+      "source": "prj_1915_the_armenian_files_and_conspiratio",
+      "target": "ent_format_concert"
+    },
+    {
+      "source": "prj_1915_the_armenian_files_and_conspiratio",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_1915_the_armenian_files_and_conspiratio",
+      "target": "ent_place_martiros_sarian_house_museum"
+    },
+    {
+      "source": "prj_80th_anniversary_state_academy_of_fine_arts",
+      "target": "ent_format_concert"
+    },
+    {
+      "source": "prj_80th_anniversary_state_academy_of_fine_arts",
+      "target": "ent_stream_infrastructure"
+    },
+    {
+      "source": "prj_80th_anniversary_state_academy_of_fine_arts",
+      "target": "ent_organization_state_academy_of_fine_arts"
+    },
+    {
+      "source": "prj_80th_anniversary_state_academy_of_fine_arts",
+      "target": "ent_place_gabriel_sundukyan_national_academic_theatre"
+    },
+    {
+      "source": "prj_antanelee_performance",
+      "target": "ent_format_performance"
+    },
+    {
+      "source": "prj_antanelee_performance",
+      "target": "ent_stream_infrastructure"
+    },
+    {
+      "source": "prj_antanelee_performance",
+      "target": "ent_stream_lab"
+    },
+    {
+      "source": "prj_antanelee_performance",
+      "target": "ent_stream_special_project"
+    },
+    {
+      "source": "prj_antanelee_performance",
+      "target": "ser_highfest"
+    },
+    {
+      "source": "prj_antanelee_performance",
+      "target": "ent_organization_highfest"
+    },
+    {
+      "source": "prj_antanelee_performance",
+      "target": "ent_place_gabriel_sundukyan_national_academic_theatre"
+    },
+    {
+      "source": "prj_art_and_science_exhibitions_at_schools",
+      "target": "ent_stream_kids_and_teens"
+    },
+    {
+      "source": "prj_art_and_science_exhibitions_at_schools",
+      "target": "ent_organization_charentsavan_school_4"
+    },
+    {
+      "source": "prj_art_and_science_exhibitions_at_schools",
+      "target": "ent_organization_yerevan_state_school_57"
+    },
+    {
+      "source": "prj_art_and_science_exhibitions_at_schools",
+      "target": "ent_place_yerevan_no_57_school_charentsavan_school_4"
+    },
+    {
+      "source": "prj_art_dreams_for_the_new_european_bauhaus",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_art_dreams_for_the_new_european_bauhaus",
+      "target": "ent_stream_community_event"
+    },
+    {
+      "source": "prj_art_dreams_for_the_new_european_bauhaus",
+      "target": "ent_person_roberto_paci_dal"
+    },
+    {
+      "source": "prj_art_dreams_for_the_new_european_bauhaus",
+      "target": "ent_organization_library_for_architecture"
+    },
+    {
+      "source": "prj_art_dreams_for_the_new_european_bauhaus",
+      "target": "ent_organization_library_for_architecture"
+    },
+    {
+      "source": "prj_artificial_intelligence_in_music_composition",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_artificial_intelligence_in_music_composition",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_artificial_intelligence_in_music_composition",
+      "target": "ent_person_lois_macdonald"
+    },
+    {
+      "source": "prj_artificial_intelligence_in_music_composition",
+      "target": "ent_place_state_philharmonia_of_armenia_ground_floor"
+    },
+    {
+      "source": "prj_asa_forum",
+      "target": "ent_format_panel_discussion"
+    },
+    {
+      "source": "prj_asa_forum",
+      "target": "ent_stream_infrastructure"
+    },
+    {
+      "source": "prj_asa_forum",
+      "target": "ent_organization_asa"
+    },
+    {
+      "source": "prj_asa_forum",
+      "target": "ent_place_state_philharmonia_of_armenia"
+    },
+    {
+      "source": "prj_audible_spaces",
+      "target": "ent_format_workshop"
+    },
+    {
+      "source": "prj_audible_spaces",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_audible_spaces",
+      "target": "ent_person_sebastian_frisch"
+    },
+    {
+      "source": "prj_audible_spaces",
+      "target": "ent_place_state_philharmonia_of_armenia_ground_floor"
+    },
+    {
+      "source": "prj_basic_sound_synthesis",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_basic_sound_synthesis",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_basic_sound_synthesis",
+      "target": "ent_person_andriesh_gandrabur"
+    },
+    {
+      "source": "prj_basic_sound_synthesis",
+      "target": "ent_place_state_philharmonia_of_armenia"
+    },
+    {
+      "source": "prj_basic_sound_synthesis_2",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_basic_sound_synthesis_2",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_basic_sound_synthesis_2",
+      "target": "ent_person_shahen_khandkaryan_aka_shhau"
+    },
+    {
+      "source": "prj_basic_sound_synthesis_2",
+      "target": "ser_synthesis_and_electronic_music"
+    },
+    {
+      "source": "prj_basic_sound_synthesis_2",
+      "target": "ent_organization_komitas_yerevan_state_conservatory"
+    },
+    {
+      "source": "prj_basic_sound_synthesis_2",
+      "target": "ent_organization_komitas_yerevan_state_conservatory"
+    },
+    {
+      "source": "prj_big_music_jam",
+      "target": "ent_artist_jimi_tenor"
+    },
+    {
+      "source": "prj_big_music_jam",
+      "target": "ent_person_artyom_manukyan"
+    },
+    {
+      "source": "prj_big_music_jam",
+      "target": "ent_format_jam_session"
+    },
+    {
+      "source": "prj_big_music_jam",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_big_music_jam",
+      "target": "ser_esthetic_joys_embassy_jimi_tenor"
+    },
+    {
+      "source": "prj_big_music_jam",
+      "target": "ent_organization_esthetic_joys_embassy_пэу"
+    },
+    {
+      "source": "prj_bring_your_own_beamer",
+      "target": "ent_person_misak_samokatian"
+    },
+    {
+      "source": "prj_bring_your_own_beamer",
+      "target": "ent_format_jam_session"
+    },
+    {
+      "source": "prj_bring_your_own_beamer",
+      "target": "ent_stream_community_event"
+    },
+    {
+      "source": "prj_bring_your_own_beamer",
+      "target": "ent_place_gabriel_sundukyan_national_academic_theatre"
+    },
+    {
+      "source": "prj_cosmic_perspective",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_cosmic_perspective",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_cosmic_perspective",
+      "target": "ent_person_jan_wierkowski"
+    },
+    {
+      "source": "prj_cosmic_perspective",
+      "target": "ent_organization_common_ground"
+    },
+    {
+      "source": "prj_cosmic_perspective",
+      "target": "ent_place_common_ground_yerevan"
+    },
+    {
+      "source": "prj_creating_live_performance_setup_and_concept",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_creating_live_performance_setup_and_concept",
+      "target": "ent_format_workshop"
+    },
+    {
+      "source": "prj_creating_live_performance_setup_and_concept",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_creating_live_performance_setup_and_concept",
+      "target": "ent_person_andriesh_gandrabur"
+    },
+    {
+      "source": "prj_creating_live_performance_setup_and_concept",
+      "target": "ser_esthetic_joys_embassy_jimi_tenor"
+    },
+    {
+      "source": "prj_creating_live_performance_setup_and_concept",
+      "target": "ent_organization_cyber_folk"
+    },
+    {
+      "source": "prj_creating_live_performance_setup_and_concept",
+      "target": "ent_organization_esthetic_joys_embassy_пэу"
+    },
+    {
+      "source": "prj_curatorial_orbit_of_contemporary_art",
+      "target": "ent_format_series_of_lectures"
+    },
+    {
+      "source": "prj_curatorial_orbit_of_contemporary_art",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_curatorial_orbit_of_contemporary_art",
+      "target": "ser_modern_contemporary_art_armenia_global_context"
+    },
+    {
+      "source": "prj_curatorial_orbit_of_contemporary_art",
+      "target": "ent_organization_nikolay_nikoghosyan_cultural_foundation"
+    },
+    {
+      "source": "prj_curatorial_orbit_of_contemporary_art",
+      "target": "ent_place_art_space_of_nikolay_nikoghosyan_cultural_foundation"
+    },
+    {
+      "source": "prj_design_stories",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_design_stories",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_design_stories",
+      "target": "ent_person_maria_cristina_didero"
+    },
+    {
+      "source": "prj_design_stories",
+      "target": "ent_organization_common_ground"
+    },
+    {
+      "source": "prj_design_stories",
+      "target": "ent_place_common_ground_yerevan"
+    },
+    {
+      "source": "prj_educational_mission_of_museums",
+      "target": "ent_person_lisa_shirinyan"
+    },
+    {
+      "source": "prj_educational_mission_of_museums",
+      "target": "ent_format_series_of_lectures"
+    },
+    {
+      "source": "prj_educational_mission_of_museums",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_educational_mission_of_museums",
+      "target": "ent_person_armen_yesayants"
+    },
+    {
+      "source": "prj_educational_mission_of_museums",
+      "target": "ser_modern_contemporary_art_armenia_global_context"
+    },
+    {
+      "source": "prj_educational_mission_of_museums",
+      "target": "ent_organization_cafesjian_center_for_the_arts"
+    },
+    {
+      "source": "prj_educational_mission_of_museums",
+      "target": "ent_organization_cafesjian_center_for_the_arts"
+    },
+    {
+      "source": "prj_educational_program_for_nopa_festival",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_educational_program_for_nopa_festival",
+      "target": "ent_format_workshop"
+    },
+    {
+      "source": "prj_educational_program_for_nopa_festival",
+      "target": "ent_stream_infrastructure"
+    },
+    {
+      "source": "prj_educational_program_for_nopa_festival",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_educational_program_for_nopa_festival",
+      "target": "ent_stream_special_project"
+    },
+    {
+      "source": "prj_educational_program_for_nopa_festival",
+      "target": "ent_organization_library_for_architecture"
+    },
+    {
+      "source": "prj_educational_program_for_nopa_festival",
+      "target": "ent_organization_nopa"
+    },
+    {
+      "source": "prj_educational_program_for_nopa_festival",
+      "target": "ent_place_northern_bus_station_yerevan_childrens_railway_yerevan_botanical_garden_library_for_architecture"
+    },
+    {
+      "source": "prj_etudes_lab_1",
+      "target": "ent_format_lab"
+    },
+    {
+      "source": "prj_etudes_lab_1",
+      "target": "ent_stream_lab"
+    },
+    {
+      "source": "prj_etudes_lab_1",
+      "target": "ent_organization_sec"
+    },
+    {
+      "source": "prj_etudes_lab_1",
+      "target": "ent_organization_woods"
+    },
+    {
+      "source": "prj_etudes_lab_1",
+      "target": "ent_place_woods_yerevan_armenia"
+    },
+    {
+      "source": "prj_how_international_festivals_are_transforming_theatre",
+      "target": "ent_format_public_talk"
+    },
+    {
+      "source": "prj_how_international_festivals_are_transforming_theatre",
+      "target": "ent_stream_infrastructure"
+    },
+    {
+      "source": "prj_how_international_festivals_are_transforming_theatre",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_how_international_festivals_are_transforming_theatre",
+      "target": "ser_chronofest"
+    },
+    {
+      "source": "prj_how_international_festivals_are_transforming_theatre",
+      "target": "ent_organization_chronofest"
+    },
+    {
+      "source": "prj_how_international_festivals_are_transforming_theatre",
+      "target": "ent_person_artur_ghukasyan"
+    },
+    {
+      "source": "prj_how_international_festivals_are_transforming_theatre",
+      "target": "ent_person_marina_davydova"
+    },
+    {
+      "source": "prj_how_international_festivals_are_transforming_theatre",
+      "target": "ent_place_common_ground_yerevan"
+    },
+    {
+      "source": "prj_industry_participants_meetup",
+      "target": "ent_organization_varpet"
+    },
+    {
+      "source": "prj_industry_participants_meetup",
+      "target": "ent_stream_community_event"
+    },
+    {
+      "source": "prj_industry_participants_meetup",
+      "target": "ent_organization_varpet"
+    },
+    {
+      "source": "prj_intersection_of_creativity_and_technology",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_intersection_of_creativity_and_technology",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_intersection_of_creativity_and_technology",
+      "target": "ent_person_carla_diana"
+    },
+    {
+      "source": "prj_intersection_of_creativity_and_technology",
+      "target": "ent_organization_common_ground"
+    },
+    {
+      "source": "prj_intersection_of_creativity_and_technology",
+      "target": "ent_place_common_ground_yerevan"
+    },
+    {
+      "source": "prj_jam_discipline_1",
+      "target": "ent_format_jam_session"
+    },
+    {
+      "source": "prj_jam_discipline_1",
+      "target": "ent_stream_community_event"
+    },
+    {
+      "source": "prj_jam_discipline_1",
+      "target": "ent_organization_the_state_philharmonia_of_armenia"
+    },
+    {
+      "source": "prj_jam_discipline_1",
+      "target": "ent_place_state_philharmonia_of_armenia"
+    },
+    {
+      "source": "prj_jam_discipline_2",
+      "target": "ent_format_jam_session"
+    },
+    {
+      "source": "prj_jam_discipline_2",
+      "target": "ent_stream_community_event"
+    },
+    {
+      "source": "prj_jam_discipline_2",
+      "target": "ent_organization_the_state_philharmonia_of_armenia"
+    },
+    {
+      "source": "prj_jam_discipline_2",
+      "target": "ent_place_state_philharmonia_of_armenia"
+    },
+    {
+      "source": "prj_kap_performance",
+      "target": "ent_format_performance"
+    },
+    {
+      "source": "prj_kap_performance",
+      "target": "ent_stream_infrastructure"
+    },
+    {
+      "source": "prj_kap_performance",
+      "target": "ent_stream_lab"
+    },
+    {
+      "source": "prj_kap_performance",
+      "target": "ser_chronofest"
+    },
+    {
+      "source": "prj_kap_performance",
+      "target": "ent_place_npak"
+    },
+    {
+      "source": "prj_liliana_cavani_retrospective",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_liliana_cavani_retrospective",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_liliana_cavani_retrospective",
+      "target": "ent_person_patrizia_fregonese_de_filippo"
+    },
+    {
+      "source": "prj_liliana_cavani_retrospective",
+      "target": "ent_organization_kin_womens_international_film_festival"
+    },
+    {
+      "source": "prj_liliana_cavani_retrospective",
+      "target": "ent_place_agbu_armenia_hall"
+    },
+    {
+      "source": "prj_making_useless_things",
+      "target": "ent_format_workshop"
+    },
+    {
+      "source": "prj_making_useless_things",
+      "target": "ent_stream_community_event"
+    },
+    {
+      "source": "prj_making_useless_things",
+      "target": "ent_stream_infrastructure"
+    },
+    {
+      "source": "prj_making_useless_things",
+      "target": "ent_person_nicolas_jaar"
+    },
+    {
+      "source": "prj_making_useless_things",
+      "target": "ent_organization_komitas_yerevan_state_conservatory"
+    },
+    {
+      "source": "prj_making_useless_things",
+      "target": "ent_organization_urvakan_festival"
+    },
+    {
+      "source": "prj_making_useless_things",
+      "target": "ent_organization_komitas_yerevan_state_conservatory"
+    },
+    {
+      "source": "prj_margins_of_armenian_modern_contemporary_art_part_1",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_margins_of_armenian_modern_contemporary_art_part_1",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_margins_of_armenian_modern_contemporary_art_part_1",
+      "target": "ser_modern_contemporary_art_armenia_global_context"
+    },
+    {
+      "source": "prj_margins_of_armenian_modern_contemporary_art_part_2",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_margins_of_armenian_modern_contemporary_art_part_2",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_margins_of_armenian_modern_contemporary_art_part_2",
+      "target": "ent_person_lisa_shirinyan"
+    },
+    {
+      "source": "prj_margins_of_armenian_modern_contemporary_art_part_2",
+      "target": "ser_modern_contemporary_art_armenia_global_context"
+    },
+    {
+      "source": "prj_music_for_airport_arrival",
+      "target": "ent_person_vardan_harutyunyan"
+    },
+    {
+      "source": "prj_music_for_airport_arrival",
+      "target": "ent_format_concert"
+    },
+    {
+      "source": "prj_music_for_airport_arrival",
+      "target": "ent_stream_infrastructure"
+    },
+    {
+      "source": "prj_music_for_airport_arrival",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_music_for_airport_arrival",
+      "target": "ent_organization_keron_foundation"
+    },
+    {
+      "source": "prj_music_for_airport_arrival",
+      "target": "ent_organization_komitas_yerevan_state_conservatory"
+    },
+    {
+      "source": "prj_music_for_airport_arrival",
+      "target": "ent_place_zvartnots_international_airport"
+    },
+    {
+      "source": "prj_music_lab_with_jimi_tenor",
+      "target": "ent_artist_jimi_tenor"
+    },
+    {
+      "source": "prj_music_lab_with_jimi_tenor",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_music_lab_with_jimi_tenor",
+      "target": "ent_format_workshop"
+    },
+    {
+      "source": "prj_music_lab_with_jimi_tenor",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_music_lab_with_jimi_tenor",
+      "target": "ser_esthetic_joys_embassy_jimi_tenor"
+    },
+    {
+      "source": "prj_music_lab_with_jimi_tenor",
+      "target": "ent_organization_cyber_folk"
+    },
+    {
+      "source": "prj_music_lab_with_jimi_tenor",
+      "target": "ent_organization_esthetic_joys_embassy_пэу"
+    },
+    {
+      "source": "prj_music_lab_with_jimi_tenor",
+      "target": "ent_organization_esthetic_joys_embassy_пэу"
+    },
+    {
+      "source": "prj_notations_laboratory_showcase",
+      "target": "ent_format_lab"
+    },
+    {
+      "source": "prj_notations_laboratory_showcase",
+      "target": "ent_stream_lab"
+    },
+    {
+      "source": "prj_notations_laboratory_showcase",
+      "target": "ent_organization_the_state_philharmonia_of_armenia"
+    },
+    {
+      "source": "prj_notations_laboratory_showcase",
+      "target": "ent_place_state_philharmonia_of_armenia_yerevan"
+    },
+    {
+      "source": "prj_on_sound_as_material",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_on_sound_as_material",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_on_sound_as_material",
+      "target": "ent_person_robert_lippok"
+    },
+    {
+      "source": "prj_on_sound_as_material",
+      "target": "ent_organization_rambalkoshe"
+    },
+    {
+      "source": "prj_on_sound_as_material",
+      "target": "ent_organization_woods"
+    },
+    {
+      "source": "prj_on_sound_as_material",
+      "target": "ent_place_woods_center"
+    },
+    {
+      "source": "prj_role_of_project_thinking_in_the_creative_process",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_role_of_project_thinking_in_the_creative_process",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_role_of_project_thinking_in_the_creative_process",
+      "target": "ent_person_aram_hovhannisyan"
+    },
+    {
+      "source": "prj_role_of_project_thinking_in_the_creative_process",
+      "target": "ent_organization_the_state_philharmonia_of_armenia"
+    },
+    {
+      "source": "prj_role_of_project_thinking_in_the_creative_process",
+      "target": "ent_place_state_philharmonia_of_armenia"
+    },
+    {
+      "source": "prj_round_table",
+      "target": "ent_stream_infrastructure"
+    },
+    {
+      "source": "prj_round_table",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_round_table",
+      "target": "ser_highfest"
+    },
+    {
+      "source": "prj_soundcrit",
+      "target": "ent_stream_community_event"
+    },
+    {
+      "source": "prj_soundcrit",
+      "target": "ent_place_state_philharmonia_of_armenia"
+    },
+    {
+      "source": "prj_tanits_toon",
+      "target": "ent_stream_community_event"
+    },
+    {
+      "source": "prj_tanits_toon",
+      "target": "ent_organization_the_state_philharmonia_of_armenia"
+    },
+    {
+      "source": "prj_tanits_toon",
+      "target": "ent_place_state_philharmonia_of_armenia"
+    },
+    {
+      "source": "prj_the_other_sounds",
+      "target": "ent_format_workshop"
+    },
+    {
+      "source": "prj_the_other_sounds",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_the_other_sounds",
+      "target": "ent_person_davit_sukiasyan"
+    },
+    {
+      "source": "prj_the_other_sounds",
+      "target": "ent_place_state_philharmonia_of_armenia_ground_floor"
+    },
+    {
+      "source": "prj_theatrical_music_modern_ballet",
+      "target": "ent_format_lecture"
+    },
+    {
+      "source": "prj_theatrical_music_modern_ballet",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_theatrical_music_modern_ballet",
+      "target": "ent_person_sergey_umroyan"
+    },
+    {
+      "source": "prj_theatrical_music_modern_ballet",
+      "target": "ent_organization_library_for_architecture"
+    },
+    {
+      "source": "prj_tresor_x_moct",
+      "target": "ent_format_panel_discussion"
+    },
+    {
+      "source": "prj_tresor_x_moct",
+      "target": "ent_stream_infrastructure"
+    },
+    {
+      "source": "prj_tresor_x_moct",
+      "target": "ent_organization_hayfilm_cluster"
+    },
+    {
+      "source": "prj_tresor_x_moct",
+      "target": "ent_organization_moct"
+    },
+    {
+      "source": "prj_tresor_x_moct",
+      "target": "ent_organization_national_library_of_armenia"
+    },
+    {
+      "source": "prj_tresor_x_moct",
+      "target": "ent_organization_tresor_berlin"
+    },
+    {
+      "source": "prj_tresor_x_moct",
+      "target": "ent_organization_national_library_of_armenia"
+    },
+    {
+      "source": "prj_whats_the_point_of_it_all",
+      "target": "ent_format_public_talk"
+    },
+    {
+      "source": "prj_whats_the_point_of_it_all",
+      "target": "ent_stream_infrastructure"
+    },
+    {
+      "source": "prj_whats_the_point_of_it_all",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_whats_the_point_of_it_all",
+      "target": "ser_chronofest"
+    },
+    {
+      "source": "prj_whats_the_point_of_it_all",
+      "target": "ent_organization_rambalkoshe"
+    },
+    {
+      "source": "prj_women_artists_in_armenian_art",
+      "target": "ent_format_series_of_lectures"
+    },
+    {
+      "source": "prj_women_artists_in_armenian_art",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_women_artists_in_armenian_art",
+      "target": "ser_modern_contemporary_art_armenia_global_context"
+    },
+    {
+      "source": "prj_women_artists_in_armenian_art",
+      "target": "ent_organization_cafesjian_center_for_the_arts"
+    },
+    {
+      "source": "prj_women_artists_in_armenian_art",
+      "target": "ent_organization_cafesjian_center_for_the_arts"
+    },
+    {
+      "source": "prj_yerevan_music_week_dark_jazz_concert",
+      "target": "ent_artist_mard_mutantar"
+    },
+    {
+      "source": "prj_yerevan_music_week_dark_jazz_concert",
+      "target": "ent_format_concert"
+    },
+    {
+      "source": "prj_yerevan_music_week_dark_jazz_concert",
+      "target": "ent_stream_infrastructure"
+    },
+    {
+      "source": "prj_yerevan_music_week_dark_jazz_concert",
+      "target": "ent_stream_lab"
+    },
+    {
+      "source": "prj_yerevan_music_week_dark_jazz_concert",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "prj_yerevan_music_week_dark_jazz_concert",
+      "target": "ent_stream_special_project"
+    },
+    {
+      "source": "prj_yerevan_music_week_dark_jazz_concert",
+      "target": "ent_organization_the_state_philharmonia_of_armenia"
+    },
+    {
+      "source": "prj_yerevan_music_week_dark_jazz_concert",
+      "target": "ent_place_state_philharmonia_of_armenia_ground_floor"
+    },
+    {
+      "source": "ser_chronofest",
+      "target": "ent_stream_infrastructure"
+    },
+    {
+      "source": "ser_chronofest",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "ser_chronofest",
+      "target": "ent_organization_chronofest"
+    },
+    {
+      "source": "ser_esthetic_joys_embassy_jimi_tenor",
+      "target": "ent_artist_jimi_tenor"
+    },
+    {
+      "source": "ser_esthetic_joys_embassy_jimi_tenor",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "ser_esthetic_joys_embassy_jimi_tenor",
+      "target": "ent_organization_cyber_folk"
+    },
+    {
+      "source": "ser_esthetic_joys_embassy_jimi_tenor",
+      "target": "ent_organization_esthetic_joys_embassy_пэу"
+    },
+    {
+      "source": "ser_esthetic_joys_embassy_jimi_tenor",
+      "target": "ent_organization_esthetic_joys_embassy_пэу"
+    },
+    {
+      "source": "ser_highfest",
+      "target": "ent_stream_infrastructure"
+    },
+    {
+      "source": "ser_highfest",
+      "target": "ent_stream_lab"
+    },
+    {
+      "source": "ser_highfest",
+      "target": "ent_stream_special_project"
+    },
+    {
+      "source": "ser_highfest",
+      "target": "ent_organization_highfest"
+    },
+    {
+      "source": "ser_highfest",
+      "target": "ent_place_gabriel_sundukyan_national_academic_theatre"
+    },
+    {
+      "source": "ser_modern_contemporary_art_armenia_global_context",
+      "target": "ent_format_series_of_lectures"
+    },
+    {
+      "source": "ser_modern_contemporary_art_armenia_global_context",
+      "target": "ent_stream_public_event"
+    },
+    {
+      "source": "ser_modern_contemporary_art_armenia_global_context",
+      "target": "ent_person_armen_yesayants"
+    },
+    {
+      "source": "ser_synthesis_and_electronic_music",
+      "target": "ent_stream_public_event"
+    }
+  ],
+  "projects": {
+    "prj_music_for_airport_arrival": {
+      "name": "Music for Airport: Arrival",
+      "label": "Music for Airport: Arrival",
+      "node_type": "event",
+      "subtype": "Public Event; Infrastructure",
+      "start_date": "2026-02-13",
+      "end_date": "2026-02-13",
+      "tooltip": "“Arrival” — the first in a trilogy of contemplative music performances by the hosq Foundation at Zvartnots International Airport."
+    },
+    "prj_tresor_x_moct": {
+      "name": "Tresor x MOCT",
+      "label": "Tresor x MOCT",
+      "node_type": "event",
+      "subtype": "Infrastructure",
+      "start_date": "2026-02-05",
+      "end_date": "2026-02-05",
+      "tooltip": "Panel discussion at the National Library of Armenia hosting a guest from the legendary Tresor Berlin together with Hayfilm Cluster."
+    },
+    "prj_tanits_toon": {
+      "name": "Tanits Toon",
+      "label": "Tanits Toon",
+      "node_type": "event",
+      "subtype": "Community Event",
+      "start_date": "2025-12-26",
+      "end_date": "2025-12-26",
+      "tooltip": "Inspired by the Armenian tradition of moving from house to house, the building becomes a galaxy of temporary worlds for one night."
+    },
+    "prj_liliana_cavani_retrospective": {
+      "name": "Liliana Cavani's Retrospective",
+      "label": "Liliana Cavani's Retrospective",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-12-14",
+      "end_date": "2025-12-14",
+      "tooltip": "An evening dedicated to the legendary Italian director Liliana Cavani."
+    },
+    "prj_making_useless_things": {
+      "name": "Making Useless Things",
+      "label": "Making Useless Things",
+      "node_type": "event",
+      "subtype": "Infrastructure; Community Event",
+      "start_date": "2025-12-13",
+      "end_date": "2025-12-15",
+      "tooltip": "A fluid, collective listening space shaped by participants, moving away from the standard lecture format."
+    },
+    "ser_modern_contemporary_art_armenia_global_context": {
+      "name": "Modern and Contemporary Art: Armenia in a Global Context",
+      "label": "Modern and Contemporary Art: Armenia in a Global Context",
+      "node_type": "series",
+      "subtype": "Public Event",
+      "start_date": "2025-09-23",
+      "end_date": "2025-12-13",
+      "tooltip": "A lecture series on Armenian modern and contemporary art in a global context."
+    },
+    "prj_educational_mission_of_museums": {
+      "name": "The Educational Mission of Museums: The Example of the Cafesjian Center for the Arts",
+      "label": "The Educational Mission of Museums: The Example of the Cafesjian Center for the Arts",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-12-13",
+      "end_date": "2025-12-13",
+      "tooltip": "Session on museum education presented through examples from the Cafesjian Center for the Arts."
+    },
+    "prj_curatorial_orbit_of_contemporary_art": {
+      "name": "The Curatorial Orbit of Contemporary Art",
+      "label": "The Curatorial Orbit of Contemporary Art",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-11-29",
+      "end_date": "2025-11-29",
+      "tooltip": "A talk examining the curatorial institution as a phenomenon rooted in the 1960s conceptual art movement and postmodernism."
+    },
+    "prj_women_artists_in_armenian_art": {
+      "name": "Women Artists in Armenian Art",
+      "label": "Women Artists in Armenian Art",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-11-08",
+      "end_date": "2025-11-08",
+      "tooltip": "A lecture tracing women artists from Aytsemnik Urartu to Nairy Baghramian, restoring them to the core narrative."
+    },
+    "prj_margins_of_armenian_modern_contemporary_art_part_2": {
+      "name": "The Margins of Armenian Modern and Contemporary Art. Part 2",
+      "label": "The Margins of Armenian Modern and Contemporary Art. Part 2",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-10-24",
+      "end_date": "2025-10-24",
+      "tooltip": "The second lecture exploring narratives that remain on the margins of Armenian modern and contemporary art history."
+    },
+    "prj_margins_of_armenian_modern_contemporary_art_part_1": {
+      "name": "The Margins of Armenian Modern and Contemporary Art. Part 1",
+      "label": "The Margins of Armenian Modern and Contemporary Art. Part 1",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-09-23",
+      "end_date": "2025-09-23",
+      "tooltip": "The first lecture in a two-part exploration of marginal narratives in Armenian modern and contemporary art."
+    },
+    "prj_art_dreams_for_the_new_european_bauhaus": {
+      "name": "Art Dreams For The New European Bauhaus",
+      "label": "Art Dreams For The New European Bauhaus",
+      "node_type": "event",
+      "subtype": "Community Event",
+      "start_date": "2025-11-30",
+      "end_date": "2025-11-30",
+      "tooltip": "Presentation of eBAU, an artist’s book of thoughts and visions for the New European Bauhaus."
+    },
+    "prj_jam_discipline_2": {
+      "name": "Jam Discipline #2",
+      "label": "Jam Discipline #2",
+      "node_type": "event",
+      "subtype": "Community Event",
+      "start_date": "2025-11-28",
+      "end_date": "2025-11-28",
+      "tooltip": "A one-night community event where different artistic disciplines meet to create."
+    },
+    "prj_1915_the_armenian_files_and_conspiratio": {
+      "name": "1915 The Armenian Files & Conspiratio",
+      "label": "1915 The Armenian Files & Conspiratio",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-11-27",
+      "end_date": "2025-11-27",
+      "tooltip": "A composition on the Armenian Genocide weaving Daniel Varoujan’s texts into a soundscape of electronic textures, acoustic instruments, and voices."
+    },
+    "prj_asa_forum": {
+      "name": "ASA Forum",
+      "label": "ASA Forum",
+      "node_type": "event",
+      "subtype": "Infrastructure",
+      "start_date": "2025-11-15",
+      "end_date": "2025-11-15",
+      "tooltip": "Discussion about sustainable models, skills for emerging creatives, and building bridges between institutions and independents."
+    },
+    "prj_soundcrit": {
+      "name": "SoundCrit",
+      "label": "SoundCrit",
+      "node_type": "event",
+      "subtype": "Community Event",
+      "start_date": "2025-11-15",
+      "end_date": "2025-11-15",
+      "tooltip": "An open feedback session helping music producers and songwriters develop their artistic ear and receive constructive feedback."
+    },
+    "prj_bring_your_own_beamer": {
+      "name": "Bring Your Own Beamer",
+      "label": "Bring Your Own Beamer",
+      "node_type": "event",
+      "subtype": "Community Event",
+      "start_date": "2025-11-07",
+      "end_date": "2025-11-07",
+      "tooltip": "A one-night-only happening for visual artists and musicians to showcase work in an immersive, spontaneous BYOB format."
+    },
+    "prj_80th_anniversary_state_academy_of_fine_arts": {
+      "name": "80th anniversary of The State Academy of Fine Arts",
+      "label": "80th anniversary of The State Academy of Fine Arts",
+      "node_type": "event",
+      "subtype": "Infrastructure",
+      "start_date": "2025-10-09",
+      "end_date": "2025-10-09",
+      "tooltip": "hosq foundation and the Academy signed a new agreement to promote creative industries and interdisciplinary projects related to image, sound, and space."
+    },
+    "ser_highfest": {
+      "name": "HighFest",
+      "label": "HighFest",
+      "node_type": "series",
+      "subtype": "Infrastructure; Special Project; Lab",
+      "start_date": "2025-10-01",
+      "end_date": "2025-10-01",
+      "tooltip": "Parent node for HighFest-linked activities grouped in the source table."
+    },
+    "prj_antanelee_performance": {
+      "name": "Antanelee Performance",
+      "label": "Antanelee Performance",
+      "node_type": "event",
+      "subtype": "Infrastructure; Special Project; Lab",
+      "start_date": "2025-10-01",
+      "end_date": "2025-10-01",
+      "tooltip": "A multidisciplinary performance created during Études Lab #1, based on the stories of its participants."
+    },
+    "prj_round_table": {
+      "name": "Round Table",
+      "label": "Round Table",
+      "node_type": "event",
+      "subtype": "Infrastructure; Public Event",
+      "start_date": "2025-10-01",
+      "end_date": "2025-10-01",
+      "tooltip": ""
+    },
+    "prj_educational_program_for_nopa_festival": {
+      "name": "Educational Program for NOPA Festival",
+      "label": "Educational Program for NOPA Festival",
+      "node_type": "event",
+      "subtype": "Public Event; Special Project; Infrastructure",
+      "start_date": "2025-09-29",
+      "end_date": "2025-10-08",
+      "tooltip": "Educational program for NOPA festival featuring a three-day hybrid seminar and workshop on sound as spatial phenomenon."
+    },
+    "prj_theatrical_music_modern_ballet": {
+      "name": "Theatrical Music — Modern Ballet",
+      "label": "Theatrical Music — Modern Ballet",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-09-26",
+      "end_date": "2025-09-26",
+      "tooltip": "A seminar on innovative approaches in contemporary music and combining electronic and acoustic instruments into a unified language."
+    },
+    "prj_yerevan_music_week_dark_jazz_concert": {
+      "name": "Yerevan Music Week: Dark Jazz Concert",
+      "label": "Yerevan Music Week: Dark Jazz Concert",
+      "node_type": "event",
+      "subtype": "Public Event; Special Project; Lab; Infrastructure",
+      "start_date": "2025-09-22",
+      "end_date": "2025-09-22",
+      "tooltip": "Mard Mutantar unfolded as a ritual in sound — a research-driven project born at Notations Lab #1."
+    },
+    "prj_the_other_sounds": {
+      "name": "The Other Sounds: Transforming Folk Recordings into Digital Instruments",
+      "label": "The Other Sounds: Transforming Folk Recordings into Digital Instruments",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-07-26",
+      "end_date": "2025-07-26",
+      "tooltip": "Workshop exploring traditional and folk recordings as raw material for modern sound design."
+    },
+    "prj_audible_spaces": {
+      "name": "Audible Spaces",
+      "label": "Audible Spaces",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-07-23",
+      "end_date": "2025-07-23",
+      "tooltip": "Workshop exploring human spatial hearing and its creative application in computer music."
+    },
+    "prj_notations_laboratory_showcase": {
+      "name": "Notations Laboratory & Showcase",
+      "label": "Notations Laboratory & Showcase",
+      "node_type": "event",
+      "subtype": "Lab",
+      "start_date": "2025-07-22",
+      "end_date": "2025-08-03",
+      "tooltip": "A two-week interdisciplinary laboratory and festival where sound, media, and performance meet Armenian classical heritage."
+    },
+    "prj_artificial_intelligence_in_music_composition": {
+      "name": "Artificial Intelligence in Music Composition",
+      "label": "Artificial Intelligence in Music Composition",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-07-19",
+      "end_date": "2025-07-19",
+      "tooltip": "An introduction to the evolving role of artificial intelligence and algorithmic systems in music composition."
+    },
+    "prj_on_sound_as_material": {
+      "name": "On Sound as Material",
+      "label": "On Sound as Material",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-06-12",
+      "end_date": "2025-06-12",
+      "tooltip": "Robert Lippok offers insight into his artistic approach to sound as both a sculptural and architectural element."
+    },
+    "ser_chronofest": {
+      "name": "Chronofest",
+      "label": "Chronofest",
+      "node_type": "series",
+      "subtype": "Public Event; Infrastructure",
+      "start_date": "2025-06-04",
+      "end_date": "2025-06-08",
+      "tooltip": "Parent node for Chronofest-linked public events grouped in the source table."
+    },
+    "prj_how_international_festivals_are_transforming_theatre": {
+      "name": "How International Festivals Are Transforming Theatre",
+      "label": "How International Festivals Are Transforming Theatre",
+      "node_type": "event",
+      "subtype": "Public Event; Infrastructure",
+      "start_date": "2025-06-08",
+      "end_date": "2025-06-08",
+      "tooltip": "Public conversation on the influence of festivals on contemporary theatre."
+    },
+    "prj_whats_the_point_of_it_all": {
+      "name": "What's the Point of It All?",
+      "label": "What's the Point of It All?",
+      "node_type": "event",
+      "subtype": "Public Event; Infrastructure",
+      "start_date": "2025-06-05",
+      "end_date": "2025-06-05",
+      "tooltip": "Participants from various countries and cultural backgrounds discuss the current purpose and role of the performing arts."
+    },
+    "prj_kap_performance": {
+      "name": "KAP Performance",
+      "label": "KAP Performance",
+      "node_type": "event",
+      "subtype": "Infrastructure; Lab",
+      "start_date": "2025-06-04",
+      "end_date": "2025-06-04",
+      "tooltip": "Performance node grouped under Chronofest in the source table."
+    },
+    "prj_art_and_science_exhibitions_at_schools": {
+      "name": "Art & Science Exhibitions at Schools",
+      "label": "Art & Science Exhibitions at Schools",
+      "node_type": "event",
+      "subtype": "Kids & Teens",
+      "start_date": "2025-05-31",
+      "end_date": "2025-06-02",
+      "tooltip": "A pilot project in schools where students aged 10-16 pitched ideas, learned new skills, and built projects for a public exhibition."
+    },
+    "prj_design_stories": {
+      "name": "Design Stories",
+      "label": "Design Stories",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-05-28",
+      "end_date": "2025-05-28",
+      "tooltip": "A lecture connecting with the Armenian international design scene through stories behind Maria Cristina Didero’s projects."
+    },
+    "ser_synthesis_and_electronic_music": {
+      "name": "Synthesis and Electronic Music",
+      "label": "Synthesis and Electronic Music",
+      "node_type": "series",
+      "subtype": "Public Event",
+      "start_date": "2025-05-21",
+      "end_date": "2025-05-21",
+      "tooltip": "Parent node for the Synthesis and Electronic Music series."
+    },
+    "prj_basic_sound_synthesis_2": {
+      "name": "Basic Sound Synthesis #2",
+      "label": "Basic Sound Synthesis #2",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-05-21",
+      "end_date": "2025-05-21",
+      "tooltip": "Lecture on sound as a way of thinking through emotion, structure, and atmosphere."
+    },
+    "prj_role_of_project_thinking_in_the_creative_process": {
+      "name": "The Role of Project Thinking in the Creative Process",
+      "label": "The Role of Project Thinking in the Creative Process",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-05-17",
+      "end_date": "2025-05-17",
+      "tooltip": "Open lecture on where inspiration meets structure and how project thinking operates inside the creative process."
+    },
+    "prj_basic_sound_synthesis": {
+      "name": "Basic Sound Synthesis",
+      "label": "Basic Sound Synthesis",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-04-08",
+      "end_date": "2025-04-08",
+      "tooltip": "Lecture / workshop on timbre, synthesizers, and noise as a sound-design material."
+    },
+    "prj_etudes_lab_1": {
+      "name": "Etudes Lab #1",
+      "label": "Etudes Lab #1",
+      "node_type": "event",
+      "subtype": "Lab",
+      "start_date": "2025-04-04",
+      "end_date": "2025-04-06",
+      "tooltip": "Experimental laboratory for sound artists, choreographers, and visual artists to collaborate and create."
+    },
+    "prj_jam_discipline_1": {
+      "name": "Jam Discipline #1",
+      "label": "Jam Discipline #1",
+      "node_type": "event",
+      "subtype": "Community Event",
+      "start_date": "2025-03-22",
+      "end_date": "2025-03-22",
+      "tooltip": "First Jam Discipline platform for audiovisual experimentation linking sound, light, code, and moving images into live systems."
+    },
+    "prj_cosmic_perspective": {
+      "name": "Cosmic Perspective",
+      "label": "Cosmic Perspective",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-03-13",
+      "end_date": "2025-03-13",
+      "tooltip": "Masterclass on how art helps humans engage with scientific concepts beyond sensory perception, from atoms to black holes."
+    },
+    "prj_intersection_of_creativity_and_technology": {
+      "name": "Intersection of Creativity and Technology",
+      "label": "Intersection of Creativity and Technology",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-03-12",
+      "end_date": "2025-03-12",
+      "tooltip": "Lecture on how creative technology through interactive objects, mixed reality, and robotics is redefining design and culture."
+    },
+    "ser_esthetic_joys_embassy_jimi_tenor": {
+      "name": "Esthetic Joys Embassy / ПЭУ x Jimi Tenor",
+      "label": "Esthetic Joys Embassy / ПЭУ x Jimi Tenor",
+      "node_type": "series",
+      "subtype": "Public Event",
+      "start_date": "2025-01-05",
+      "end_date": "2025-01-05",
+      "tooltip": "Parent node for Jimi Tenor activities grouped in the source table."
+    },
+    "prj_creating_live_performance_setup_and_concept": {
+      "name": "Creating live performance setup & concept",
+      "label": "Creating live performance setup & concept",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-01-05",
+      "end_date": "2025-01-05",
+      "tooltip": "Workshop / lecture activity linked to the Jimi Tenor day of events."
+    },
+    "prj_music_lab_with_jimi_tenor": {
+      "name": "Music lab with Jimi Tenor",
+      "label": "Music lab with Jimi Tenor",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-01-05",
+      "end_date": "2025-01-05",
+      "tooltip": "Music lab and public learning session with Jimi Tenor and Cyber Folk."
+    },
+    "prj_big_music_jam": {
+      "name": "Big music jam",
+      "label": "Big music jam",
+      "node_type": "event",
+      "subtype": "Public Event",
+      "start_date": "2025-01-05",
+      "end_date": "2025-01-05",
+      "tooltip": "A jam session with Jimi Tenor, Artyom Manukyan, and other Armenian musicians."
+    },
+    "prj_industry_participants_meetup": {
+      "name": "Industry Participants Meetup",
+      "label": "Industry Participants Meetup",
+      "node_type": "event",
+      "subtype": "Community Event",
+      "start_date": "",
+      "end_date": "",
+      "tooltip": ""
+    }
+  },
+  "filter_options": {
+    "stream": [
+      "Community Event",
+      "Infrastructure",
+      "Kids & Teens",
+      "Lab",
+      "Public Event",
+      "Special Project"
+    ],
+    "format": [
+      "Concert",
+      "Jam Session",
+      "Lab",
+      "Lecture",
+      "Panel Discussion",
+      "Performance",
+      "Public Talk",
+      "Series of Lectures",
+      "Workshop"
+    ],
+    "node_type": [
+      "event",
+      "series"
+    ]
+  }
+}
